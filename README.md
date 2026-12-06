@@ -1,4 +1,20 @@
-# Build-Bench Challenge website
+# Build-Bench Challenge
+
+## Formal evaluation source
+
+The [competition evaluator](evaluation/README.md) contains the deployed source
+preparation and agent runner, canonical patch extraction, clean-copy replay,
+offline target builds, package/ISA checks, platform-fault review logic, final
+scoring, and focused regression tests. It is independent of the older website
+backend documented below. The evaluation README maps each report stage to its
+implementation and provides runnable patch, artifact-inspection and scoring
+commands.
+
+正式评测代码见 [`evaluation/`](evaluation/README.md)，包括源码准备、智能体运行、
+补丁提取、干净副本重放、离线构建、产物与架构检查、平台故障复核及计分规则。
+同分队伍并列，耗时和 Token 不用于打破同分。
+
+## Website and submission service
 
 Website, Agent submission service, and durable Full Evaluation MVP for the
 Build-Bench Challenge at the ICSE 2027 Competition Track.
